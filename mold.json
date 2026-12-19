@@ -1,0 +1,85 @@
+{
+  "product_id": "prod-ord-new-1797668760434",
+  "client_name": "Meridian Home Goods",
+  "signoff": "Halden Trail Support",
+  "created_at": "2026-12-19T08:26:21.953Z",
+  "learned": {
+    "approval_limit_cents": 25000,
+    "holiday_limit_cents": 15000,
+    "label_fee_cents": 800,
+    "refund_window_days": 30,
+    "holiday_refund_window_days": 45,
+    "late_max_days": 60,
+    "handoff_returns_over": 3,
+    "holiday_credit_bonus_pct": 10,
+    "holiday_from": "11-15",
+    "holiday_to": "12-31"
+  },
+  "defaults_marked": [
+    {
+      "key": "signoff",
+      "value": "Halden Trail Support",
+      "source": "published default"
+    },
+    {
+      "key": "rules",
+      "value": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R12"
+      ],
+      "source": "published default"
+    },
+    {
+      "key": "holiday_live",
+      "value": false,
+      "source": "published default"
+    },
+    {
+      "key": "repeat_counts_current",
+      "value": true,
+      "source": "published default"
+    }
+  ],
+  "policy": {
+    "signoff": "Halden Trail Support",
+    "rules": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "R12"
+    ],
+    "approval_limit_cents": 25000,
+    "holiday_live": false,
+    "label_fee_cents": 800,
+    "refund_window_days": 30,
+    "holiday_refund_window_days": 45,
+    "late_max_days": 60,
+    "handoff_returns_over": 3,
+    "repeat_counts_current": true,
+    "holiday_limit_cents": 15000,
+    "holiday_credit_bonus_pct": 10,
+    "holiday_from": "11-15",
+    "holiday_to": "12-31"
+  },
+  "rules": [],
+  "conversations": 24,
+  "answered": 24
+}
